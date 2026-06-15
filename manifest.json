@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Copy hovered link",
+  "version": "1.0",
+  "description": "Copies the URL of the link currently under the mouse.",
+  "permissions": ["clipboardWrite"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
